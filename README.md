@@ -20,13 +20,21 @@ Developed an object recognition pipeline that uses OpenCV to extract foreground 
 
 <img src="./keys.jpg" width="350" alt="Gemini recognition result for keys">
 
-https://github.com/user-attachments/assets/5da7013a-e2a9-4a0d-a44d-53191cf0349a
+
+
+https://github.com/user-attachments/assets/156d9783-6666-46fa-be06-05ad4ee39daa
+
+
 
 ## Gemini-Assisted Vision-Guided Grasping with a TM5 Collaborative Robot
 
 Extended the recognition pipeline to robotic grasping by combining Gemini-based object identification with vision-based object localization. A calibration board establishes the mapping between image coordinates and the robot-base coordinate frame, allowing the Techman TM5 collaborative robot to move to the identified object's location and execute a grasp.
 
-https://github.com/user-attachments/assets/39737258-43ca-44bf-8ccb-7fc759fdc8d3
+
+
+https://github.com/user-attachments/assets/5507b8de-ec3a-4d60-ac83-a8b6a10d213a
+
+
 ## Vision-Guided Robotic Packing and Multi-Tray Planning with TM5 and ROS 2
 
 Developed an automated robotic packing system that integrates eye-in-hand vision, digital I/O communication, ROS 2-based packing planning, and robotic manipulation.
