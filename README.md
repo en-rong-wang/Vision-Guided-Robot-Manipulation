@@ -67,14 +67,22 @@ flowchart TD
 
 The TM5 identifies five rectangular objects and communicates their identities to the ROS 2 packing planner. The planner computes a space-efficient arrangement within a single tray, and the robot autonomously executes the corresponding packing sequence and placement orientations.
 
-https://github.com/user-attachments/assets/0a0ae677-4d5d-449d-a758-953cd9a15c70
+
+
+https://github.com/user-attachments/assets/5644ddfb-d876-4eb8-a6c2-9d296a6102a3
+
+
 
 #### Demo 2 — Vision-Guided Multi-Tray Packing (7 Objects)
 
 This scenario demonstrates automated packing with seven rectangular objects that require two trays. The ROS 2 planner distributes the objects across the trays and computes the corresponding packing sequences and placement orientations. After the first tray is cleared, the robot continues packing the remaining objects according to the second-tray arrangement, demonstrating sequential multi-tray execution.
 
 
-https://github.com/user-attachments/assets/b2ccf98f-2eb6-4639-b294-bd3cc7fab9fb
+
+
+https://github.com/user-attachments/assets/3bd92ee1-b702-4970-9234-a2522c4da4db
+
+
 
 
 
