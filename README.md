@@ -1,5 +1,5 @@
 # Vision-Guided-Robot-Manipulation
-Vision-guided robotic manipulation using a Techman TM5 collaborative robot, integrating ML-based object detection, coordinate transformations, and automated pick-and-place tasks.
+Vision-guided robotic manipulation using a Techman TM5 collaborative robot, integrating ML-based object detection, multimodal object recognition, coordinate transformations, ROS 2-based packing planning, and automated pick-and-place operations.
 ## Vision-Guided Candy Sorting with a TM5 Collaborative Robot
 
 Built an automated pick-and-place system that sorts milk and lemon candies using a TM5 collaborative robot and its built-in camera.
@@ -27,6 +27,69 @@ https://github.com/user-attachments/assets/5da7013a-e2a9-4a0d-a44d-53191cf0349a
 Extended the recognition pipeline to robotic grasping by combining Gemini-based object identification with vision-based object localization. A calibration board establishes the mapping between image coordinates and the robot-base coordinate frame, allowing the Techman TM5 collaborative robot to move to the identified object's location and execute a grasp.
 
 https://github.com/user-attachments/assets/39737258-43ca-44bf-8ccb-7fc759fdc8d3
+## Vision-Guided Robotic Packing and Multi-Tray Planning with TM5 and ROS 2
+
+Developed an automated robotic packing system that integrates eye-in-hand vision, digital I/O communication, ROS 2-based packing planning, and robotic manipulation.
+
+- Used the TM5's built-in contour-based pattern matching to identify rectangular objects of different sizes on the workspace.
+
+- Established digital I/O communication between the TM5 and an external computer, using dedicated high-level digital output signals to indicate the presence of corresponding objects.
+
+- Developed a ROS 2 packing planner that uses predefined object dimensions to compute space-efficient arrangements, packing sequences, and placement orientations across single or multiple trays.
+
+- Integrated vision-based localization, coordinate transformations, orientation compensation, and pneumatic suction control to execute the planned pick-and-place operations autonomously.
+
+- The framework could be extended to automated parcel packing for industrial logistics by incorporating depth perception and online object dimension estimation.
+
+### System Architecture
+
+```mermaid
+flowchart TD
+    A["Eye-in-Hand Camera"]
+    --> B["Contour-Based Pattern Matching"]
+    --> C["Digital I/O Communication"]
+    --> D["ROS 2 Object Identification and Dimension Lookup"]
+    --> E["Single / Multi-Tray Packing Planner"]
+    --> F["Packing Sequence and Placement Pose"]
+    --> G["TM5 Robot Execution"]
+    --> H["Pneumatic Suction and Object Placement"]
+```
+
+### Experimental Demonstration
+
+#### Demo 1 — Vision-Guided Single-Tray Packing (5 Objects)
+
+The TM5 identifies five rectangular objects and communicates their identities to the ROS 2 packing planner. The planner computes a space-efficient arrangement within a single tray, and the robot autonomously executes the corresponding packing sequence and placement orientations.
+
+https://github.com/user-attachments/assets/0a0ae677-4d5d-449d-a758-953cd9a15c70
+
+#### Demo 2 — Vision-Guided Multi-Tray Packing (7 Objects)
+
+This scenario demonstrates automated packing with seven rectangular objects that require two trays. The ROS 2 planner distributes the objects across the trays and computes the corresponding packing sequences and placement orientations. After the first tray is cleared, the robot continues packing the remaining objects according to the second-tray arrangement, demonstrating sequential multi-tray execution.
+
+
+https://github.com/user-attachments/assets/b2ccf98f-2eb6-4639-b294-bd3cc7fab9fb
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
