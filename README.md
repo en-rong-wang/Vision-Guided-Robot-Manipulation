@@ -44,6 +44,12 @@ Developed an automated robotic packing system that integrates eye-in-hand vision
 ### System Architecture
 
 ```mermaid
+---
+config:
+  markdownAutoWrap: false
+  flowchart:
+    wrappingWidth: 600
+---
 flowchart TD
     A["Eye-in-Hand Camera"]
     --> B["Contour-Based Pattern Matching"]
